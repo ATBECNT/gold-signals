@@ -1,17 +1,37 @@
 {
- "fetched_at": "2026-12-04T12:32:26.837661+00:00",
+ "fetched_at": "2026-12-07T08:02:35.143602+00:00",
  "events": [
   {
-   "title": "Average Hourly Earnings m/m",
-   "time": "2026-12-04T13:30:00+00:00"
+   "title": "Federal Funds Rate",
+   "time": "2026-12-09T19:00:00+00:00"
   },
   {
-   "title": "Non-Farm Employment Change",
-   "time": "2026-12-04T13:30:00+00:00"
+   "title": "FOMC Economic Projections",
+   "time": "2026-12-09T19:00:00+00:00"
   },
   {
-   "title": "Unemployment Rate",
-   "time": "2026-12-04T13:30:00+00:00"
+   "title": "FOMC Statement",
+   "time": "2026-12-09T19:00:00+00:00"
+  },
+  {
+   "title": "FOMC Press Conference",
+   "time": "2026-12-09T19:30:00+00:00"
+  },
+  {
+   "title": "Core CPI m/m",
+   "time": "2026-12-10T13:30:00+00:00"
+  },
+  {
+   "title": "Core CPI y/y",
+   "time": "2026-12-10T13:30:00+00:00"
+  },
+  {
+   "title": "CPI m/m",
+   "time": "2026-12-10T13:30:00+00:00"
+  },
+  {
+   "title": "CPI y/y",
+   "time": "2026-12-10T13:30:00+00:00"
   }
  ]
 }
